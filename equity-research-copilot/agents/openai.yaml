@@ -1,0 +1,4 @@
+interface:
+  display_name: "行研证据助手"
+  short_description: "将本地财报中的经营指标、页码和原页截图整理为可逐条复核的 Excel 底稿"
+  default_prompt: "使用 $equity-research-copilot 拆解研究问题，对获准使用的本地 PDF 拟定规则，核对候选结果。"
